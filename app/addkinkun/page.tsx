@@ -75,7 +75,7 @@ export default function AddKinkunPage() {
             <img
               src="/logo.png"
               alt="logo"
-              className="mx-auto mt-4 h-20 w-20 object-contain"
+              className="mx-auto mt-4 h-50 w-75 object-contain"
             />
           </div>
 
@@ -157,7 +157,7 @@ export default function AddKinkunPage() {
         </div>
 
         <footer className="mt-10 text-center text-xs text-gray-600">
-          <p>Created by Panithan</p>
+          <p>Created by SAU</p>
           <p>Copyright © 2025 All rights reserved.</p>
         </footer>
       </section>
